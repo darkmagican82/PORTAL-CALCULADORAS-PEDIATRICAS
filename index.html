@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Calculadoras Pediátricas</title>
+    <!-- Adicione a linha do favicon aqui quando tiver o link do ícone -->
+    <!-- Exemplo: <link rel="icon" type="image/png" href="URL_DO_SEU_ICONE.png"> -->
+    <style>
+        /* Estilo da Abordagem 1: Gradiente Vibrante e Moderno */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            /* O gradiente vibrante que você escolheu */
+            background: linear-gradient(135deg, #6DD5FA, #2980B9);
+            color: #333;
+        }
+        .container {
+            background-color: rgba(255, 255, 255, 0.9); /* Fundo do card com leve transparência */
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            width: 90%;
+            max-width: 600px;
+        }
+        h1 {
+            color: #2c3e50; /* Um azul escuro para o título */
+            margin-bottom: 30px;
+            font-size: 2.2em;
+        }
+        .calculators-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 15px; /* Espaço entre os botões */
+        }
+        .calculator-link {
+            display: block;
+            background-color: #3498DB; /* Azul principal para os botões */
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 600;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .calculator-link:hover, .calculator-link:focus {
+            transform: translateY(-3px); /* Efeito de levantar ao passar o mouse */
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+            background-color: #2980B9; /* Tom de azul mais escuro no hover */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Portal de Calculadoras Pediátricas</h1>
+        <ul class="calculators-list">
+            <li>
+                <a class="calculator-link" href="https://script.google.com/macros/s/AKfycbxe5e3U7fc4ZByOpFs-DEwI3E6ke6CvSIjBFnpd7FkCaO34UzfO2ly9WyALxEKFiLkd/exec" >
+                    Calculadora Pediátrica de Fluidos
+                </a>
+            </li>
+            <li>
+                <a class="calculator-link" href="https://script.google.com/macros/s/AKfycbzH2tMHtPyT5fR6KQw-6MuhiB4uaq7Xq0whCJOg7j8cjfQPS5z7jSA8HUt1C-JaiJ4xrw/exec" >
+                    Calculadora de Tubo por Idade
+                </a>
+            </li>
+            <li>
+                <a class="calculator-link" href="https://script.google.com/macros/s/AKfycbzTCkr3b4dG7pNf4ODu_jZyFix4Htv55_i19ubPL8eTbsAn9Y3E8zfwNJg54u9PEtRc/exec" >
+                    Calculadora Pediátrica de DVA
+                </a>
+            </li>
+        </ul>
+    </div>
+
+</body>
+</html>
